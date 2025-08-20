@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASCII Cow</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            display: flex;
+            justify-content: flex-start;
+            align-items: flex-start;
+            font-family: 'Courier New', Courier, monospace;
+            overflow: hidden;
+        }
+        
+        .container {
+            text-align: left;
+        }
+        
+        .cow {
+            background: linear-gradient(135deg, #5d4037 0%, #c0c0c0 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: clamp(32px, 5vw, 64px);
+            line-height: 1;
+            white-space: pre;
+            font-family: 'Consolas', 'Monaco', 'Lucida Console', 'Liberation Mono', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Courier New', monospace;
+            letter-spacing: 0;
+            filter: drop-shadow(0 0 10px rgba(255,255,255,0.2));
+            font-variant-ligatures: none;
+            font-feature-settings: "liga" 0;
+        }
+        
+        .grass {
+            color: #27ae60;
+            font-size: clamp(32px, 5vw, 64px);
+            line-height: 0.8;
+            white-space: pre;
+            font-family: 'Consolas', 'Monaco', 'Lucida Console', 'Liberation Mono', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Courier New', monospace;
+            letter-spacing: 0;
+            margin-top: -10px;
+            text-shadow: 0 0 5px rgba(39, 174, 96, 0.3);
+        }
+        
+        h1 {
+            color: #888;
+            font-size: clamp(20px, 4vw, 48px);
+            margin-bottom: 30px;
+            font-weight: 300;
+            letter-spacing: 8px;
+        }
+        
+        @media (max-width: 600px) {
+            .cow { font-size: 24px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <br>
+        <pre class="cow">
+           __n__n__
+    .------`-\00/-'
+   /  ##  ## (oo)
+  / \## __   ./
+     |//YY \|/
+     |||   |||
+        </pre>
+        <pre class="grass">
+  "'`"'`"'`"'`
+        </pre>
+        <br>
+    </div>
+</body>
+</html>
